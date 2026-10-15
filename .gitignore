@@ -1,0 +1,58 @@
+# ============================================================
+#  2026 电赛 H 题 —— 滚珠位置控制 (STM32F407VET6)
+#  开发环境：Keil MDK (uVision5) + STM32F4xx 标准外设库
+#
+#  加本文件前：约 36.7 MB（其中 Project/Objects 与 Project/Listings 占约 30.9 MB）
+#  加本文件后：约  6 MB（自研代码 + STM32 标准外设库 + 工程文件）
+# ============================================================
+
+# ---------- Keil MDK 构建产物 ----------
+Project/Objects/
+Project/Listings/
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.axf
+*.hex
+*.sct
+*.sct.Bak
+*.htm
+*.build_log.htm
+*.iex
+
+# ---------- Keil 用户界面状态（每人不同，不要提交） ----------
+*.uvguix.*
+*.uvgui.*
+*.bak
+*.i
+
+# ---------- 调试器 / IDE ----------
+JLinkSettings.ini
+.vscode/
+
+# ---------- 临时文件 ----------
+tmp/
+debug.log
+*.log
+
+# ---------- 系统文件 ----------
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ============================================================
+#  以下内容必须保留（不要加入忽略列表）：
+#    Project/STM32F407.uvprojx   Keil 工程文件
+#    Project/STM32F407.uvoptx    工程选项
+#    Project/DebugConfig/        调试配置（仅 15 KB）
+#    HARDWARE/  SYSTEM/  MY/     自研代码
+#    STM32/                      STM32F4xx 标准外设库 + CMSIS（约 5.7 MB）
+#                                保留以保证仓库自包含、拉下来即可编译
+# ============================================================
+
+# ---------- EIDE 工程配置与 CMSIS 包缓存（机器相关 / 可重新解包，不入库） ----------
+Project/.eide/
+Project/.cmsis/
+Project/build/
