@@ -152,6 +152,7 @@ MaixCAM 视觉 ball_vx (像素/30ms) ──► 速度环(PID) ──┴──►
 
 ## 七、构建与烧录
 
+
 1. **Keil uVision5**：打开 `Project/STM32F407.uvprojx` → 目标配置选 `Debug` → Build
    （Arm Compiler 5 与 6 均可，见第六节第 3 条）
 2. **VS Code + EIDE**：打开 `Project/STM32F407.code-workspace`
